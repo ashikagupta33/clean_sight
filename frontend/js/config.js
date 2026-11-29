@@ -3,7 +3,7 @@
  * Backend/ML team: edit this file and the RESPONSE_MAP block in api.js. Nothing else.
  */
 export const CONFIG = {
-  API_BASE_URL: "http://localhost:8000", // FastAPI base URL, no trailing slash
+ API_BASE_URL: "https://cleansight-api-hczd.onrender.com", // FastAPI base URL, no trailing slash
   REQUEST_TIMEOUT_MS: 60000,
   MAX_FILE_MB: 10,
   ALLOWED_TYPES: ["image/jpeg", "image/png", "image/webp"],
